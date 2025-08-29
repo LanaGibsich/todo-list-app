@@ -17,15 +17,15 @@ def delete_tasks(index):
     task= tasks.pop(index)
     print(f"Deleted:{task}")
 # Step 5: Mark task complete
-
-
+def mark_complete(index):
+    
 # Demo flow (you can run this file directly: python todo.py)
 if __name__ == "__main__":
     add_task("Finish Cyber 201 assignment")
     add_task("Push code to GitHub")
     view_tasks()
-    delete_tasks(0)
+    delete_tasks(1)
     view_tasks()
-    #mark_complete(0)
+    mark_complete(0)
     #view_tasks()
     #save_tasks()
